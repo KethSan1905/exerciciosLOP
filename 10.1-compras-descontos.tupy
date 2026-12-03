@@ -1,0 +1,18 @@
+# Declarar variáveis
+real valorCompra, desconto, valorFinal
+
+# Entrada de dados
+ler (valorCompra)
+
+# Saida
+enquanto valorCompra < 0.0:
+    escrever ("Valor inválido", valorCompra)
+se valorCompra > 100.0:
+    desconto <- valorCompra * 0.10
+    escrever("Desconto de 10% aplicado na compra: R$",valorFinal)
+senao:
+    desconto <- valorCompra * 0.05
+    escrever("Desconto de 5% aplicado na compra: R$",valorFinal)
+
+#Operações
+valorFinal <- valorCompra - desconto

@@ -1,0 +1,11 @@
+# Declarar variáveis
+inteiro valor
+
+# Entrada de dados
+ler (valor)
+
+# Saida
+se valor mod 3 == 0 e valor mod 5 == 0:
+    escrever("É multiplo de 3 e 5")
+senão: 
+     escrever("Não é multiplo de 3 e 5")

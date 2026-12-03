@@ -1,0 +1,11 @@
+# Declarar variáveis
+real A
+
+# Entrada de dados
+ler (A)
+
+# Verificar se o for impar somar 8 senão somar 5
+se A mod 2 != 0.0:
+    escrever("Resultado é ímpar:", A + 8 )
+senão: 
+     escrever("Resultado é par:", A + 5)

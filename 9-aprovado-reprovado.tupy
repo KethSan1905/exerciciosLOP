@@ -1,0 +1,13 @@
+# Declarar variáveis
+real nota1
+
+# Entrada de dados
+ler (nota1)
+
+# Saida
+se nota1>= 7.0:
+    escrever("Aproavdo")
+senão se nota1 < 5.0: 
+     escrever("Reprovado")
+senão se nota1:
+    escrever("Recuperação")

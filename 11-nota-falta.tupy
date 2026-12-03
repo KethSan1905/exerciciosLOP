@@ -1,0 +1,16 @@
+# Declarar variáveis
+inteiro faltas
+real notaFinal 
+
+# Entrada de dados
+ler (faltas, notaFinal)
+
+# Saida
+se faltas > 15:
+    escrever("Reprovado por faltas.")
+senão se faltas <= 15:
+    se notaFinal >= 50.0:
+        escrever("Aprovado")
+senão:
+    escrever("Reprovado por nota")
+escrever("Faltas:", faltas, "Nota final:", notaFinal)
